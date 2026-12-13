@@ -44,7 +44,6 @@ footer {
 
 header a {
   align-items: center;
-  color: inherit;
   display: flex;
   gap: 0.707rem;
   text-decoration: none;
@@ -65,6 +64,7 @@ main p {
 
 main a {
   color: var(--theme-color);
+  text-underline-offset: 0.25em;
   transition: color 1s 1s;
 }
 
